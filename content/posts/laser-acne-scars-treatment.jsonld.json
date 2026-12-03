@@ -1,0 +1,52 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "dateModified": "2026-12-03T08:00:00.000Z",
+    "datePublished": "2026-12-03T08:00:00.000Z",
+    "headline": "טיפול בצלקות אקנה בלייזר",
+    "mainEntityOfPage": {
+      "@id": "https://www.4man.co.il/post/laser-acne-scars-treatment",
+      "@type": "itemPage",
+      "url": "https://www.4man.co.il/post/laser-acne-scars-treatment"
+    },
+    "description": "טיפול בצלקות אקנה וכתמי פוסט-אקנה לגברים באמצעות לייזר PicoWay של קנדלה בקליניקה 4MAN בתל אביב. כמה טיפולים צריך, התאמה לעור כהה והנחיות לפני ואחרי.",
+    "url": "https://www.4man.co.il/post/laser-acne-scars-treatment",
+    "image": "https://www.4man.co.il/media/fb072e_be7691735b4c4baca13996a0c3e425bc~mv2.jpg",
+    "publisher": {
+      "@type": "Organization",
+      "name": "4 Man Tlv",
+      "url": "https://www.4man.co.il"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "אפשר לטפל בצלקות אקנה גם אם יש לי עור כהה?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "כן. בקליניקה 4MAN משתמשים בלייזר PicoWay שמתאים גם לעור כהה. בפגישת הייעוץ המטפל בודק את גוון העור שלך ואת סוג הצלקות, ומתאים לך את תוכנית הטיפול."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "האם אני צריך לחכות לחורף כדי להתחיל?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "אפשר להתחיל גם בקיץ, כל עוד אתה יכול להקפיד על הנחיות ההגנה מהשמש לפני כל מפגש ואחריו. אם כבר קבעת חופשה, כדאי להגיד את זה למטפל כשאתה מתאם את התור."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "יש לי גם צלקות וגם כתמים כהים. אצטרך שתי סדרות טיפולים?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "לא בהכרח. במקרים מסוימים אפשר לטפל בצלקות ובכתמים באותה סדרת טיפולי לייזר. בפגישת האבחון המטפל יגיד לך אם טיפול משולב מתאים לך."
+        }
+      }
+    ]
+  }
+]
