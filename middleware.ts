@@ -1,6 +1,18 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
+const GONE_PATHS = new Set([
+  "/profile/info43978/profile",
+  "/profile/analyst40868/profile",
+  "/profile/erez18010338144/profile",
+  "/inquiry-services-page",
+]);
+
+function normalizedPath(pathname: string) {
+  if (pathname.length > 1 && pathname.endsWith("/")) return pathname.slice(0, -1);
+  return pathname;
+}
+
 export function middleware(request: NextRequest) {
   const host = request.headers.get("host")?.split(":")[0];
   if (host === "4man.co.il") {
@@ -11,7 +23,17 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(url, 301);
   }
 
-  const path = request.nextUrl.pathname;
+  const path = normalizedPath(request.nextUrl.pathname);
+  if (GONE_PATHS.has(path)) {
+    return new NextResponse("Gone", {
+      status: 410,
+      headers: {
+        "content-type": "text/plain; charset=utf-8",
+        "x-robots-tag": "noindex, nofollow",
+        "cache-control": "public, max-age=0, must-revalidate",
+      },
+    });
+  }
   if (path === "/blog" || path.startsWith("/blog/")) {
     return NextResponse.redirect(new URL("/articles", request.url), 301);
   }

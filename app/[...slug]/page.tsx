@@ -11,9 +11,11 @@ function pathname(slug: string[]) {
   return "/" + slug.map(decodeURIComponent).join("/");
 }
 
+const EXCLUDED_PATHS = new Set(["/inquiry-services-page"]);
+
 export function generateStaticParams() {
   return allPagePaths()
-    .filter((p) => p !== "/" && !p.startsWith("/post/") && !p.startsWith("/profile/"))
+    .filter((p) => p !== "/" && !p.startsWith("/post/") && !p.startsWith("/profile/") && !EXCLUDED_PATHS.has(p))
     .map((p) => ({ slug: p.split("/").filter(Boolean) }));
 }
 
