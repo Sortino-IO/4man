@@ -211,7 +211,6 @@ function InfoGrid({ cards }: { cards: { title: string; href: string; img: Extrac
 function HomeView({ page }: { page: PageData }) {
   const blocks = page.blocks;
   const title = blocks.find((b) => b.type === "h");
-  const subtitle = blocks.find((b) => b.type === "p");
   const mountain = blocks.find((b) => b.type === "img" && (b.alt === "Mountain" || b.src.includes("b2eb6890")));
   const vito = blocks.findIndex((b) => b.type === "img" && (b.alt.includes("ויטו") || b.src.includes("1756427082374")));
   const contact = blocks.findIndex((b) => b.type === "h" && strip(b.type === "h" ? b.html : "").includes("צור קשר"));
@@ -231,7 +230,11 @@ function HomeView({ page }: { page: PageData }) {
         <HeroVideo />
         <div className="hero-copy">
           {title && title.type === "h" ? <h2 dangerouslySetInnerHTML={{ __html: title.html }} /> : <h2>4MAN</h2>}
-          {subtitle && subtitle.type === "p" ? <p dangerouslySetInnerHTML={{ __html: subtitle.html }} /> : null}
+          <h1>
+            אסתטיקה פרטית לגברים בלבד בתל אביב
+            <br />
+            <span>טיפולי פנים, הסרת שיער בלייזר, הסרת קעקועים ועוד</span>
+          </h1>
         </div>
       </section>
 

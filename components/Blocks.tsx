@@ -46,16 +46,18 @@ function BlockView({ block }: { block: Block }) {
       </nav>
     );
   }
+  if (block.type === "gap") return <div className="zw" aria-hidden="true" />;
   if (block.type === "h") {
     const Tag = (`h${Math.min(6, Math.max(1, block.level))}` as "h1" | "h2" | "h3" | "h4" | "h5" | "h6");
     if (!block.html || block.html === "\u200b" || !block.html.replace(/\u200b/g, "").trim()) {
-      return <Tag className="zw" dangerouslySetInnerHTML={{ __html: block.html || "<br/>" }} />;
+      return <div className="zw" aria-hidden="true" />;
     }
     const plain = block.html.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
     const compact = block.level === 2 && plain === "הסרת שיער בכל השיטות";
-    return <Tag className={compact ? "h-35" : undefined} dangerouslySetInnerHTML={{ __html: block.html }} />;
+    const className = [compact ? "h-35" : "", block.className || ""].filter(Boolean).join(" ") || undefined;
+    return <Tag className={className} dangerouslySetInnerHTML={{ __html: block.html }} />;
   }
-  if (block.type === "p") return <p dangerouslySetInnerHTML={{ __html: block.html }} />;
+  if (block.type === "p") return <p className={block.className} dangerouslySetInnerHTML={{ __html: block.html }} />;
   if (block.type === "ul" || block.type === "ol") {
     const Tag = block.type;
     return (

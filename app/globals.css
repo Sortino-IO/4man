@@ -307,6 +307,43 @@ img { max-width: 100%; height: auto; }
 .blocks figure, .prose .site-img, .prose p .site-img { margin: 18px 0; }
 .site-img { width: 100%; height: auto; display: block; }
 .zw { min-height: 1em; }
+.blocks .zw,
+.prose .zw {
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 8px 0 14px;
+  min-height: 1.4em;
+}
+.hero-text .blocks .zw {
+  font-size: 38px;
+  line-height: 1.35;
+  margin: 8px 0 14px;
+  min-height: 1.35em;
+}
+.page-body .blocks h1 + .zw {
+  font-size: 22px;
+  line-height: 1.6;
+  min-height: 1.6em;
+}
+.page-body .blocks h2.h1-look {
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 8px 0 14px;
+}
+.treatment-banner .blocks h2.h1-look {
+  font-size: clamp(28px, 4vw, 40px);
+  margin: 0 0 16px;
+}
+.page.hub .blocks .hub-lead {
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.5;
+  max-width: 780px;
+  margin: 10px auto 8px;
+  text-align: center;
+}
 
 .crumbs { color: #fff; font-size: 16px; font-weight: 700; margin-bottom: 12px; text-align: right; }
 .crumbs a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
@@ -373,7 +410,14 @@ img { max-width: 100%; height: auto; }
   font-weight: 500;
   color: var(--gold);
 }
-.hero-copy p { font-size: clamp(18px, 2vw, 26px); margin: 8px 0 0; }
+.hero-copy h1,
+.hero-copy p {
+  font-size: clamp(18px, 2vw, 26px);
+  font-weight: 400;
+  line-height: 1.35;
+  margin: 8px 0 0;
+}
+.hero-copy h1 span { display: block; }
 
 .services-band {
   background: #111 center/cover no-repeat;

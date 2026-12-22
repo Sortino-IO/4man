@@ -66,11 +66,13 @@ export default async function PostPage({ params }: Props) {
             text.replace(/[\s\u200b]/g, "") ? (
               <h1 key={i}>{text}</h1>
             ) : (
-              <h1 key={i}>
-                <br />
-              </h1>
+              <div key={i} className="zw" aria-hidden="true" />
             ),
           )}
+          {decoded === "body-areas-for-mens-waxing" ||
+          decoded === "לא-תמיד-לייזר-הוא-הפתרון-היחיד-לפעמים-השילוב-הוא-הסוד" ? (
+            <div className="zw" aria-hidden="true" />
+          ) : null}
           <MDXRemote source={post.content} components={{ SiteImage }} />
         </div>
         <section className="recent">
