@@ -2,8 +2,9 @@ export type Crumb = { text: string; href: string };
 
 export type Block =
   | { type: "crumbs"; items: Crumb[] }
-  | { type: "h"; level: number; html: string }
-  | { type: "p"; html: string }
+  | { type: "h"; level: number; html: string; className?: string }
+  | { type: "p"; html: string; className?: string }
+  | { type: "gap" }
   | { type: "ul"; items: string[] }
   | { type: "ol"; items: string[] }
   | { type: "img"; src: string; alt: string; w: number; h: number }
